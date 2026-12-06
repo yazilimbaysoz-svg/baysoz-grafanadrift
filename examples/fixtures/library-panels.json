@@ -1,0 +1,13 @@
+{
+  "result": {
+    "elements": [
+      {
+        "uid": "lib-latency",
+        "name": "Latency",
+        "kind": 1,
+        "version": 5,
+        "model": { "type": "timeseries", "title": "Latency" }
+      }
+    ]
+  }
+}

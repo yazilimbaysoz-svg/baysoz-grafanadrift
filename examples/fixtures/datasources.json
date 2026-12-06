@@ -1,0 +1,27 @@
+[
+  {
+    "uid": "prom-main",
+    "name": "Prometheus",
+    "type": "prometheus",
+    "isDefault": true,
+    "access": "proxy",
+    "url": "http://prometheus.monitoring.svc:9090"
+  },
+  {
+    "uid": "loki-main",
+    "name": "Loki",
+    "type": "loki",
+    "isDefault": true,
+    "access": "proxy",
+    "url": "http://loki.monitoring.svc:3100",
+    "secureJsonData": {
+      "basicAuthPassword": "EXAMPLE_ONLY_NOT_A_REAL_SECRET"
+    }
+  },
+  {
+    "uid": "prom-main",
+    "name": "Prometheus (migrated copy)",
+    "type": "prometheus",
+    "isDefault": false
+  }
+]

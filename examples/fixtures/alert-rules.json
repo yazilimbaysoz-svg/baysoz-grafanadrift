@@ -1,0 +1,33 @@
+[
+  {
+    "uid": "api-5xx-burn",
+    "title": "API 5xx burn",
+    "folderUID": "platform",
+    "condition": "D",
+    "data": [
+      {
+        "refId": "A",
+        "datasourceUid": "prom-main",
+        "model": { "expr": "sum(rate(http_requests_total{status=~\"5..\"}[5m]))" }
+      },
+      {
+        "refId": "B",
+        "datasourceUid": "__expr__",
+        "model": { "expression": "A" }
+      }
+    ],
+    "noDataState": "NoData",
+    "execErrState": "Alerting",
+    "notification_settings": { "receiver": "pager" }
+  },
+  {
+    "uid": "api-latency-burn",
+    "title": "API latency burn",
+    "folderUID": "missing-folder",
+    "condition": "A",
+    "data": [{ "refId": "A", "datasourceUid": "prom-retired" }],
+    "noDataState": "Broken",
+    "execErrState": "Nope",
+    "notification_settings": { "receiver": "ghost" }
+  }
+]

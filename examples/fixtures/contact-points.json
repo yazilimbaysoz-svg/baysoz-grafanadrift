@@ -1,0 +1,23 @@
+[
+  {
+    "uid": "cp-pager",
+    "name": "pager",
+    "type": "pagerduty",
+    "settings": { "integrationKey": "EXAMPLE_REDACTED" }
+  },
+  {
+    "uid": "cp-pager-dupe",
+    "name": "pager",
+    "type": "email",
+    "settings": { "addresses": "oncall@example.invalid" }
+  },
+  {
+    "uid": "cp-orphan",
+    "name": "orphan-slack",
+    "type": "slack",
+    "settings": {
+      "url": "https://hooks.example.invalid/services/x",
+      "token": "EXAMPLE_ONLY_NOT_A_REAL_TOKEN"
+    }
+  }
+]

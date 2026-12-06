@@ -1,0 +1,48 @@
+{
+  "uid": "api-overview",
+  "title": "API Overview",
+  "schemaVersion": 39,
+  "folderUid": "platform",
+  "templating": {
+    "list": [
+      { "name": "env", "type": "query", "query": "label_values(up, env)" },
+      { "name": "env", "type": "custom", "query": "dev,prod" },
+      {
+        "name": "datasource",
+        "type": "datasource",
+        "datasource": { "type": "prometheus", "uid": "prom-retired" }
+      },
+      { "name": "zone", "type": "query", "query": "label_values($region)" }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "Requests",
+      "datasource": { "type": "prometheus", "uid": "prom-retired" },
+      "targets": [
+        {
+          "expr": "sum(rate(http_requests_total[$__rate_interval]))",
+          "datasource": { "type": "prometheus", "uid": "prom-retired" }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Errors",
+      "datasource": "-- Mixed --",
+      "targets": [
+        { "expr": "sum(rate(http_errors_total{job=\"$job\"}[5m]))" },
+        {
+          "expr": "sum(rate(http_errors_total{env=\"$env\"}[5m]))",
+          "datasource": { "type": "prometheus", "uid": "prom-main" }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Shared latency",
+      "libraryPanel": { "uid": "lib-latency", "name": "Latency", "version": 2 }
+    }
+  ]
+}

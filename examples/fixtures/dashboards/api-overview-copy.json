@@ -1,0 +1,13 @@
+{
+  "uid": "api-overview",
+  "title": "API Overview (copied)",
+  "schemaVersion": 39,
+  "folderUid": "missing-folder",
+  "panels": [
+    {
+      "id": 1,
+      "title": "Shared latency",
+      "libraryPanel": { "uid": "lib-ghost", "name": "Missing library panel" }
+    }
+  ]
+}

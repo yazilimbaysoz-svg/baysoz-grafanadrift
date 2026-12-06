@@ -1,0 +1,11 @@
+{
+  "receiver": "pager",
+  "group_by": ["grafana_folder", "alertname"],
+  "routes": [
+    {
+      "receiver": "ghost",
+      "matchers": ["severity=critical"],
+      "continue": false
+    }
+  ]
+}
