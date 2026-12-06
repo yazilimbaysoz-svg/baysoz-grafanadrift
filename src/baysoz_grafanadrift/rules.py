@@ -1,4 +1,7 @@
-"""The deterministic rule catalog and evaluation engine."""
+"""The deterministic rule catalog and evaluation engine.
+
+Baysöz Labs <baysozlabs@proton.me>
+"""
 
 from __future__ import annotations
 

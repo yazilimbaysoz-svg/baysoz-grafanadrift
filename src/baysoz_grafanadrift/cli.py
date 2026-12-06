@@ -1,4 +1,7 @@
-"""Command-line interface for baysoz-grafanadrift."""
+"""Command-line interface for baysoz-grafanadrift.
+
+Baysöz Labs <baysozlabs@proton.me>
+"""
 
 from __future__ import annotations
 

@@ -1,3 +1,5 @@
+"""CLI integration tests — Baysöz Labs <baysozlabs@proton.me>."""
+
 from __future__ import annotations
 
 import json

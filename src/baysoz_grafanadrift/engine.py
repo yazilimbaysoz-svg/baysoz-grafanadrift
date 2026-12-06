@@ -1,4 +1,7 @@
-"""High-level orchestration: load, classify, evaluate, aggregate."""
+"""High-level orchestration: load, classify, evaluate, aggregate.
+
+Baysöz Labs <baysozlabs@proton.me>
+"""
 
 from __future__ import annotations
 

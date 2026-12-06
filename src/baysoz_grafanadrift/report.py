@@ -1,4 +1,7 @@
-"""Human-readable and machine-readable (JSON) report renderers."""
+"""Human-readable and machine-readable (JSON) report renderers.
+
+Baysöz Labs <baysozlabs@proton.me>
+"""
 
 from __future__ import annotations
 

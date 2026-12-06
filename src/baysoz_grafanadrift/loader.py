@@ -1,5 +1,7 @@
 """Deterministic filesystem discovery and JSON parsing.
 
+Baysöz Labs <baysozlabs@proton.me>
+
 The loader never guesses at asset semantics; it only turns files into
 :class:`Document` objects. Classification happens later in ``inventory``.
 """

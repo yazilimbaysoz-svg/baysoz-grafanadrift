@@ -1,3 +1,5 @@
+"""Rule-engine tests — Baysöz Labs <baysozlabs@proton.me>."""
+
 from __future__ import annotations
 
 from typing import Any

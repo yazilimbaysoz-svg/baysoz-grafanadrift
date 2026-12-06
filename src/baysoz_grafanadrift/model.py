@@ -1,4 +1,7 @@
-"""Typed data model shared by the loader, inventory, rules and reporters."""
+"""Typed data model shared by the loader, inventory, rules and reporters.
+
+Baysöz Labs <baysozlabs@proton.me>
+"""
 
 from __future__ import annotations
 

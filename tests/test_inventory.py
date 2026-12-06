@@ -1,3 +1,5 @@
+"""Inventory classification tests — Baysöz Labs <baysozlabs@proton.me>."""
+
 from __future__ import annotations
 
 from baysoz_grafanadrift.inventory import (

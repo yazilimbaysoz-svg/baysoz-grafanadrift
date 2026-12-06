@@ -1,4 +1,7 @@
-"""Module execution shim: ``python -m baysoz_grafanadrift``."""
+"""Module execution shim: ``python -m baysoz_grafanadrift``.
+
+Baysöz Labs <baysozlabs@proton.me>
+"""
 
 from __future__ import annotations
 

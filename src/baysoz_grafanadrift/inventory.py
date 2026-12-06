@@ -1,5 +1,7 @@
 """Asset classification and graph extraction.
 
+Baysöz Labs <baysozlabs@proton.me>
+
 Grafana exports arrive in several shapes depending on whether they came from
 the HTTP API, provisioning, Git Sync, or a Grafana "export for sharing"
 dialog. This module classifies documents by structure (never by filename) and

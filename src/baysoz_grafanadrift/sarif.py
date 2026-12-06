@@ -1,4 +1,7 @@
-"""SARIF 2.1.0 renderer for GitHub code-scanning and CI gates."""
+"""SARIF 2.1.0 renderer for GitHub code-scanning and CI gates.
+
+Baysöz Labs <baysozlabs@proton.me>
+"""
 
 from __future__ import annotations
 
